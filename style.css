@@ -1,0 +1,13 @@
+#area {
+  width: 300px;
+  height: 200px;
+  background-color: gray;
+  margin: 20px auto;
+  border: 2px solid black;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 15px;
+  font-size: 16px;
+}
